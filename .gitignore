@@ -1,0 +1,14 @@
+# KiCad backups, history and caches
+*-backups/
+.history/
+*.kicad_prl
+*.bak
+*.bck
+*.lck
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+
+# OS junk
+.DS_Store
+Thumbs.db
