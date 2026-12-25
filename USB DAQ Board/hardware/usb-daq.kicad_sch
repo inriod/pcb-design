@@ -8115,7 +8115,7 @@
 		)
 		(uuid "16174d4c-5041-4621-8e8b-383000fddbf4")
 	)
-	(label "USB_D+"
+	(label "USB_D-"
 		(at 115.57 123.19 0)
 		(effects
 			(font
@@ -8165,7 +8165,7 @@
 		)
 		(uuid "676ab5d6-d7d2-4a35-9bdc-10996a8a287d")
 	)
-	(label "USB_D-"
+	(label "USB_D+"
 		(at 115.57 125.73 0)
 		(effects
 			(font
@@ -8185,7 +8185,7 @@
 		)
 		(uuid "6f5af76f-182b-4212-b6b0-c94422727db0")
 	)
-	(label "USB_D-"
+	(label "USB_D+"
 		(at 105.41 125.73 180)
 		(effects
 			(font
@@ -8245,7 +8245,7 @@
 		)
 		(uuid "92dec927-9264-4dc4-8b22-1d03b91a0941")
 	)
-	(label "USB_D+"
+	(label "USB_D-"
 		(at 105.41 123.19 180)
 		(effects
 			(font
@@ -11634,28 +11634,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "ca10667e-ec99-49a8-b209-da901642fa80")
+			(uuid "ca10667e-ec99-49a8-b209-da901642fa81")
 		)
 		(pin "1"
-			(uuid "ce064c57-a65e-499c-8d86-5d5b814fd85b")
+			(uuid "ce064c57-a65e-499c-8d86-5d5b814fd85c")
 		)
 		(pin "8"
 			(uuid "9aab6cd0-458d-43fd-a35b-86896520948f")
 		)
 		(pin "5"
-			(uuid "5abfa5b2-90da-40b8-8ac8-f5419d9c2b95")
+			(uuid "5abfa5b2-90da-40b8-8ac8-f5419d9c2b96")
 		)
 		(pin "6"
-			(uuid "998ffbf1-d8e5-47c7-ab16-913d892b155d")
+			(uuid "998ffbf1-d8e5-47c7-ab16-913d892b155e")
 		)
 		(pin "2"
-			(uuid "0364f6e7-efb1-4b96-95fd-82f1ae3f08c7")
+			(uuid "0364f6e7-efb1-4b96-95fd-82f1ae3f08c8")
 		)
 		(pin "4"
 			(uuid "1928efc7-be76-44b1-ac67-1aacba5092a6")
 		)
 		(pin "3"
-			(uuid "b2f815d3-8669-4314-8ffd-fd30d17b7f8d")
+			(uuid "b2f815d3-8669-4314-8ffd-fd30d17b7f8e")
 		)
 		(instances
 			(project "usb-daq"
@@ -12992,7 +12992,7 @@
 			(uuid "b4b1ba59-4be4-4111-b3a7-9a7fbfbdc328")
 		)
 		(pin "5"
-			(uuid "86448f92-00bd-4d20-8405-bc841e4d038a")
+			(uuid "86448f92-00bd-4d20-8405-bc841e4d038b")
 		)
 		(pin "2"
 			(uuid "dbb53115-edd5-470a-8367-371df6c459ea")
@@ -13001,16 +13001,16 @@
 			(uuid "cfac74ae-d289-46c1-8b25-9332f41196fa")
 		)
 		(pin "6"
-			(uuid "06b6325d-3052-4f05-bcf4-db56631bc61a")
+			(uuid "06b6325d-3052-4f05-bcf4-db56631bc61b")
 		)
 		(pin "4"
-			(uuid "539fe642-34e3-4d65-a70c-1448528b219c")
+			(uuid "539fe642-34e3-4d65-a70c-1448528b219d")
 		)
 		(pin "7"
-			(uuid "91126d91-57bf-44f5-97c5-52117c2b8ceb")
+			(uuid "91126d91-57bf-44f5-97c5-52117c2b8cec")
 		)
 		(pin "8"
-			(uuid "27e611b0-6131-4a8b-b4aa-33eba9b34c65")
+			(uuid "27e611b0-6131-4a8b-b4aa-33eba9b34c66")
 		)
 		(instances
 			(project "usb-daq"
@@ -15410,28 +15410,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "fcd41d52-a526-4e29-85cf-5b083a6985b8")
+			(uuid "fcd41d52-a526-4e29-85cf-5b083a6985b9")
 		)
 		(pin "5"
 			(uuid "47c24179-2282-4024-94f7-08121faac3b7")
 		)
 		(pin "2"
-			(uuid "c23c246a-cdb3-4798-8c8e-fbe978aacc86")
+			(uuid "c23c246a-cdb3-4798-8c8e-fbe978aacc87")
 		)
 		(pin "3"
-			(uuid "54129a64-3d97-4318-b984-28143736d65c")
+			(uuid "54129a64-3d97-4318-b984-28143736d65d")
 		)
 		(pin "6"
 			(uuid "8fb90ed0-c942-488f-8bd2-df8be753c763")
 		)
 		(pin "4"
-			(uuid "e4965aaa-796b-459d-b162-f979b4830a1c")
+			(uuid "e4965aaa-796b-459d-b162-f979b4830a1d")
 		)
 		(pin "7"
 			(uuid "e14e2ac9-c5e0-42c4-a049-14cf1d73c06f")
 		)
 		(pin "8"
-			(uuid "a7637301-5d91-4433-9c81-c5fc9cfc09b1")
+			(uuid "a7637301-5d91-4433-9c81-c5fc9cfc09b2")
 		)
 		(instances
 			(project "usb-daq"

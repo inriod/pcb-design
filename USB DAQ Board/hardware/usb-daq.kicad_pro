@@ -557,11 +557,7 @@
       },
       {
         "netclass": "USB",
-        "pattern": "USB_D+"
-      },
-      {
-        "netclass": "USB",
-        "pattern": "USB_D-"
+        "pattern": "/USB_D*"
       }
     ]
   },
