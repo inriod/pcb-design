@@ -5251,6 +5251,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "MCU"
 		(exclude_from_sim no)
@@ -6398,6 +6537,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 109.22) (xy 66.04 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc4b6d9-b18d-47a0-bb54-01c7a17e458b")
+	)
+	(wire
+		(pts
 			(xy 278.13 158.75) (xy 278.13 160.02)
 		)
 		(stroke
@@ -6788,6 +6937,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 43.18) (xy 40.64 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e5a025-3f49-4270-a0d5-6ffb991d19d3")
+	)
+	(wire
+		(pts
 			(xy 86.36 120.65) (xy 86.36 115.57)
 		)
 		(stroke
@@ -6985,6 +7144,16 @@
 			(type default)
 		)
 		(uuid "96f1d032-16db-4a39-bd0c-a69f90bc4221")
+	)
+	(wire
+		(pts
+			(xy 66.04 110.49) (xy 64.77 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9826f4de-565a-4202-9e49-24ccdf78f07b")
 	)
 	(wire
 		(pts
@@ -7748,16 +7917,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 43.18) (xy 40.64 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f41ba7c7-8abe-499a-b02d-f2d44bb759b1")
-	)
-	(wire
-		(pts
 			(xy 41.91 247.65) (xy 43.18 247.65)
 		)
 		(stroke
@@ -7956,7 +8115,7 @@
 		)
 		(uuid "16174d4c-5041-4621-8e8b-383000fddbf4")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 115.57 123.19 0)
 		(effects
 			(font
@@ -7976,7 +8135,7 @@
 		)
 		(uuid "278f58fa-c285-4247-a81f-ca764b95f800")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 64.77 130.81 0)
 		(effects
 			(font
@@ -7996,7 +8155,7 @@
 		)
 		(uuid "3f25e22d-bbde-4390-8e9a-8fc289c840c0")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 318.77 109.22 0)
 		(effects
 			(font
@@ -8006,7 +8165,7 @@
 		)
 		(uuid "676ab5d6-d7d2-4a35-9bdc-10996a8a287d")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 115.57 125.73 0)
 		(effects
 			(font
@@ -8026,7 +8185,7 @@
 		)
 		(uuid "6f5af76f-182b-4212-b6b0-c94422727db0")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 105.41 125.73 180)
 		(effects
 			(font
@@ -8046,16 +8205,6 @@
 		)
 		(uuid "706c1f51-39aa-4e5b-b306-7e044b73b3da")
 	)
-	(label "VBUS"
-		(at 64.77 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "723e11c7-2534-484c-a806-1930afa69d53")
-	)
 	(label "NRST"
 		(at 340.36 88.9 180)
 		(effects
@@ -8065,16 +8214,6 @@
 			(justify right bottom)
 		)
 		(uuid "75f3a0e8-60f1-4308-a896-2e48245500a0")
-	)
-	(label "VBUS"
-		(at 39.37 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7aa6241f-ae53-46d1-82e6-1766fb12f4e9")
 	)
 	(label "CH2_IN"
 		(at 264.16 220.98 180)
@@ -8086,7 +8225,7 @@
 		)
 		(uuid "8a8a9d2a-c395-4d6c-97e3-f98ac3dcb85f")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 64.77 125.73 0)
 		(effects
 			(font
@@ -8096,7 +8235,7 @@
 		)
 		(uuid "8c5533df-9e6e-44ab-9890-521dd3648df0")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 318.77 111.76 0)
 		(effects
 			(font
@@ -8106,7 +8245,7 @@
 		)
 		(uuid "92dec927-9264-4dc4-8b22-1d03b91a0941")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 105.41 123.19 180)
 		(effects
 			(font
@@ -8135,16 +8274,6 @@
 			(justify left bottom)
 		)
 		(uuid "b1df6b5a-b0db-48d5-b7aa-21f29a4bd10e")
-	)
-	(label "VBUS"
-		(at 110.49 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b4d841e8-055f-4943-a732-c3058cf39cf0")
 	)
 	(label "SWCLK"
 		(at 318.77 116.84 0)
@@ -8176,7 +8305,7 @@
 		)
 		(uuid "e67bd9e0-d060-4001-88d4-47ac6d7455e9")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 64.77 128.27 0)
 		(effects
 			(font
@@ -8196,7 +8325,7 @@
 		)
 		(uuid "ee1a4eab-bf55-4202-888c-eab06892ba29")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 64.77 123.19 0)
 		(effects
 			(font
@@ -10215,7 +10344,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "25MHz"
 			(at 243.84 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11205,7 +11334,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "BOOT"
 			(at 250.952 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11369,7 +11498,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x05"
+		(property "Value" "SWD"
 			(at 350.52 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11627,7 +11756,7 @@
 		(dnp no)
 		(uuid "5dc33abb-eb81-4a91-83d2-02f516eebabb")
 		(property "Reference" "J1"
-			(at 59.182 103.378 0)
+			(at 49.53 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11636,8 +11765,8 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 45.212 105.41 0)
+		(property "Value" "USB-C"
+			(at 49.53 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12137,6 +12266,84 @@
 			(project "usb-daq"
 				(path "/a2ea3553-c000-4e43-92d7-887f85a8430e"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 33.02 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ad90c22-99f6-4323-b461-27ac027fba99")
+		(property "Reference" "#PWR023"
+			(at 33.02 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 33.02 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 33.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c2d69a6-8dce-477d-b554-a454fed69b1c")
+		)
+		(instances
+			(project "usb-daq"
+				(path "/a2ea3553-c000-4e43-92d7-887f85a8430e"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -13523,6 +13730,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 110.49 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82b82b27-4b9a-403f-9c45-880853c2ab75")
+		(property "Reference" "#PWR053"
+			(at 110.49 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 110.49 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 110.49 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d54f8512-988b-4273-86a1-64219ff599fd")
+		)
+		(instances
+			(project "usb-daq"
+				(path "/a2ea3553-c000-4e43-92d7-887f85a8430e"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 322.58 52.07 0)
 		(unit 1)
@@ -14316,6 +14601,84 @@
 			(project "usb-daq"
 				(path "/a2ea3553-c000-4e43-92d7-887f85a8430e"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 66.04 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96322390-f04d-49bd-86eb-6a892ebe21d5")
+		(property "Reference" "#PWR052"
+			(at 66.04 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 66.04 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 66.04 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d1ec8b3-c274-4600-8dee-b531abf8e6ee")
+		)
+		(instances
+			(project "usb-daq"
+				(path "/a2ea3553-c000-4e43-92d7-887f85a8430e"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -15720,7 +16083,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "RESET"
 			(at 221.742 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17313,7 +17676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "INPUT"
 			(at 273.05 222.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
